@@ -1,0 +1,6 @@
+0001;Python;Guido van Rossum;AVAILABLE;
+0002;Chinese;None;UNAVAILABLE;
+0003;Artificial Intelligence;None;AVAILABLE;
+0004;Science;None;UNAVAILABLE;
+0006;Minecraft;Mojang;AVAILABLE;
+0008;Multilingual;None;UNAVAILABLE;
